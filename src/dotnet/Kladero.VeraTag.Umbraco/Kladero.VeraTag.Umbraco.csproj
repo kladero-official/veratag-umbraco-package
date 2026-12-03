@@ -1,0 +1,42 @@
+<Project Sdk="Microsoft.NET.Sdk.Razor">
+  <Import Project="GeneratedVersion.props" Condition="Exists('GeneratedVersion.props')" />
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+    <IsPackable>true</IsPackable>
+    <!-- The backoffice files are static web assets served from the site root, under /App_Plugins/VeraTag. -->
+    <StaticWebAssetBasePath>/</StaticWebAssetBasePath>
+    <PackageId>Kladero.VeraTag.Umbraco</PackageId>
+    <PackageVersion>$(VeraTagReleaseVersion)</PackageVersion>
+    <Version>$(VeraTagReleaseVersion)</Version>
+    <Authors>Kladero GmbH</Authors>
+    <Company>Kladero GmbH</Company>
+    <Description>Deliver verifiable content disclosures and synchronize a vera[tag] channel in Umbraco.</Description>
+    <PackageTags>umbraco;umbraco-marketplace;veratag;disclosure;transparency</PackageTags>
+    <PackageProjectUrl>https://github.com/kladero/veratag-umbraco-package</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/kladero/veratag-umbraco-package</RepositoryUrl>
+    <PackageLicenseExpression>GPL-2.0-or-later</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageIcon>nuget-icon.png</PackageIcon>
+    <IncludeSymbols>false</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+    <AnalysisLevel>latest-all</AnalysisLevel>
+    <AnalysisMode>All</AnalysisMode>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Umbraco.Cms.Web.Common" Version="[17.7.1]" />
+    <PackageReference Include="Umbraco.Cms.Api.Management" Version="[17.7.1]" />
+    <!-- Umbraco 17.7.1 pulls in releases with published security advisories; require patched ones. -->
+    <PackageReference Include="MessagePack" Version="3.1.12" />
+    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="10.0.15" />
+    <PackageReference Include="System.Security.Cryptography.Xml" Version="10.0.15" />
+    <Content Include="../../../App_Plugins/VeraTag/**/*" Link="wwwroot/App_Plugins/VeraTag/%(RecursiveDir)%(Filename)%(Extension)" Pack="false" />
+    <None Include="../../../LICENSE;../../../TRADEMARKS.md;../../../THIRD_PARTY_NOTICES.txt" Pack="true" PackagePath="/" />
+    <None Update="nuget-icon.png" Pack="true" PackagePath="/" />
+    <None Update="README.md" Pack="true" PackagePath="/README.md" />
+  </ItemGroup>
+</Project>

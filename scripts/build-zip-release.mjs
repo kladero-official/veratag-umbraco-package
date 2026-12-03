@@ -1,0 +1,14 @@
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { entry, filesIn, verifyNugetRuntime, zipEntries } from './package-package.mjs';
+const root = fileURLToPath(new URL('../', import.meta.url));
+const { name, version } = JSON.parse(readFileSync(join(root, 'package.json'), 'utf8'));
+if (name !== 'veratag-umbraco-package' || !/^(?:0|[1-9]\d*)\.(?:0|[1-9]\d*)\.(?:0|[1-9]\d*)$/.test(version)) throw new Error('Invalid package name/version');
+const artifact = `artifacts/Kladero.VeraTag.Umbraco.${version}.nupkg`;
+const pluginEntries=filesIn(join(root,'App_Plugins'),'App_Plugins');
+verifyNugetRuntime(readFileSync(join(root,artifact)),version,pluginEntries);
+const items = [entry(join(root,artifact),artifact), ...['LICENSE','TRADEMARKS.md','THIRD_PARTY_NOTICES.txt'].map(name=>entry(join(root,name),name))];
+const output = join(root,'dist',`${name}-${version}.zip`);
+zipEntries(items,output);
+console.log(`Created dist/${name}-${version}.zip`);

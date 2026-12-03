@@ -1,0 +1,37 @@
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[*.{js,mjs,ts,tsx,json,css}]
+indent_style = space
+indent_size = 2
+
+# Analyzer rules that do not fit this package. Everything else in the "All" analysis mode stays an error.
+[*.cs]
+# Addresses are plain strings in the wire format the admin screens and the backend exchange.
+dotnet_diagnostic.CA1054.severity = none
+dotnet_diagnostic.CA1055.severity = none
+dotnet_diagnostic.CA1056.severity = none
+# Closed "one of" types are modelled as nested records on purpose.
+dotnet_diagnostic.CA1034.severity = none
+# Names mirror the wire contract.
+dotnet_diagnostic.CA1720.severity = none
+# BCP 47 language tags, header names and hex digests are lower case by their own standards.
+dotnet_diagnostic.CA1308.severity = none
+# Nullable reference types are enabled and these public members are only called by the framework and this package.
+dotnet_diagnostic.CA1062.severity = none
+# Performance suggestions: injected services stay instance members, and logging here is rare.
+dotnet_diagnostic.CA1822.severity = none
+dotnet_diagnostic.CA1848.severity = none
+dotnet_diagnostic.CA1859.severity = none
+# VeraTagError always carries a code and HTTP status, so the conventional exception shapes would be meaningless.
+dotnet_diagnostic.CA1032.severity = none
+dotnet_diagnostic.CA1710.severity = none
+
+# The renderer file name is a SHA-256 digest and the verification token is limited to letters, digits, "_" and "-".
+[**/Features/{RenderScriptCache,VerificationFileService}.cs]
+dotnet_diagnostic.CA3003.severity = none

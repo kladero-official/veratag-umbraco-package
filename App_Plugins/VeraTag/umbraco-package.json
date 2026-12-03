@@ -1,0 +1,204 @@
+{
+  "name": "vera[tag]",
+  "id": "Kladero.VeraTag.Umbraco",
+  "version": "1.0.0",
+  "extensions": [
+    {
+      "type": "icons",
+      "alias": "Kladero.VeraTag.Icons",
+      "name": "vera[tag] icons",
+      "js": "/App_Plugins/VeraTag/icons.js"
+    },
+    {
+      "type": "section",
+      "alias": "Kladero.VeraTag.Section",
+      "name": "vera[tag]",
+      "meta": {
+        "label": "vera[tag]",
+        "pathname": "veratag",
+        "icon": "kladero-veratag-white"
+      },
+      "conditions": [
+        {
+          "alias": "Umb.Condition.CurrentUser.IsAdmin"
+        }
+      ]
+    },
+    {
+      "type": "menu",
+      "alias": "Kladero.VeraTag.Menu",
+      "name": "vera[tag] menu"
+    },
+    {
+      "type": "sectionSidebarApp",
+      "kind": "menu",
+      "alias": "Kladero.VeraTag.Sidebar",
+      "name": "vera[tag]",
+      "meta": {
+        "label": "vera[tag]",
+        "menu": "Kladero.VeraTag.Menu"
+      },
+      "conditions": [
+        {
+          "alias": "Umb.Condition.SectionAlias",
+          "match": "Kladero.VeraTag.Section"
+        },
+        {
+          "alias": "Umb.Condition.CurrentUser.IsAdmin"
+        }
+      ]
+    },
+    {
+      "type": "dashboard",
+      "alias": "Kladero.VeraTag.Dashboard.General",
+      "name": "General",
+      "element": "/App_Plugins/VeraTag/veratag-host.js",
+      "meta": {
+        "label": "General",
+        "pathname": "general"
+      },
+      "conditions": [
+        {
+          "alias": "Umb.Condition.SectionAlias",
+          "match": "Kladero.VeraTag.Section"
+        },
+        {
+          "alias": "Umb.Condition.CurrentUser.IsAdmin"
+        }
+      ]
+    },
+    {
+      "type": "menuItem",
+      "kind": "link",
+      "alias": "Kladero.VeraTag.Menu.General",
+      "name": "General",
+      "meta": {
+        "label": "General",
+        "icon": "kladero-veratag-color",
+        "href": "/umbraco/section/veratag/dashboard/general",
+        "menus": [
+          "Kladero.VeraTag.Menu"
+        ]
+      },
+      "conditions": [
+        {
+          "alias": "Umb.Condition.CurrentUser.IsAdmin"
+        }
+      ]
+    },
+    {
+      "type": "dashboard",
+      "alias": "Kladero.VeraTag.Dashboard.Content",
+      "name": "Content",
+      "element": "/App_Plugins/VeraTag/veratag-host.js",
+      "meta": {
+        "label": "Content",
+        "pathname": "disclosures"
+      },
+      "conditions": [
+        {
+          "alias": "Umb.Condition.SectionAlias",
+          "match": "Kladero.VeraTag.Section"
+        },
+        {
+          "alias": "Umb.Condition.CurrentUser.IsAdmin"
+        }
+      ]
+    },
+    {
+      "type": "menuItem",
+      "kind": "link",
+      "alias": "Kladero.VeraTag.Menu.Content",
+      "name": "Content",
+      "meta": {
+        "label": "Content",
+        "icon": "kladero-veratag-color",
+        "href": "/umbraco/section/veratag/dashboard/disclosures",
+        "menus": [
+          "Kladero.VeraTag.Menu"
+        ]
+      },
+      "conditions": [
+        {
+          "alias": "Umb.Condition.CurrentUser.IsAdmin"
+        }
+      ]
+    },
+    {
+      "type": "dashboard",
+      "alias": "Kladero.VeraTag.Dashboard.Synchronization",
+      "name": "Synchronization",
+      "element": "/App_Plugins/VeraTag/veratag-host.js",
+      "meta": {
+        "label": "Synchronization",
+        "pathname": "synchronization"
+      },
+      "conditions": [
+        {
+          "alias": "Umb.Condition.SectionAlias",
+          "match": "Kladero.VeraTag.Section"
+        },
+        {
+          "alias": "Umb.Condition.CurrentUser.IsAdmin"
+        }
+      ]
+    },
+    {
+      "type": "menuItem",
+      "kind": "link",
+      "alias": "Kladero.VeraTag.Menu.Synchronization",
+      "name": "Synchronization",
+      "meta": {
+        "label": "Synchronization",
+        "icon": "kladero-veratag-color",
+        "href": "/umbraco/section/veratag/dashboard/synchronization",
+        "menus": [
+          "Kladero.VeraTag.Menu"
+        ]
+      },
+      "conditions": [
+        {
+          "alias": "Umb.Condition.CurrentUser.IsAdmin"
+        }
+      ]
+    },
+    {
+      "type": "dashboard",
+      "alias": "Kladero.VeraTag.Dashboard.Settings",
+      "name": "Settings",
+      "element": "/App_Plugins/VeraTag/veratag-host.js",
+      "meta": {
+        "label": "Settings",
+        "pathname": "settings"
+      },
+      "conditions": [
+        {
+          "alias": "Umb.Condition.SectionAlias",
+          "match": "Kladero.VeraTag.Section"
+        },
+        {
+          "alias": "Umb.Condition.CurrentUser.IsAdmin"
+        }
+      ]
+    },
+    {
+      "type": "menuItem",
+      "kind": "link",
+      "alias": "Kladero.VeraTag.Menu.Settings",
+      "name": "Settings",
+      "meta": {
+        "label": "Settings",
+        "icon": "kladero-veratag-color",
+        "href": "/umbraco/section/veratag/dashboard/settings",
+        "menus": [
+          "Kladero.VeraTag.Menu"
+        ]
+      },
+      "conditions": [
+        {
+          "alias": "Umb.Condition.CurrentUser.IsAdmin"
+        }
+      ]
+    }
+  ]
+}
