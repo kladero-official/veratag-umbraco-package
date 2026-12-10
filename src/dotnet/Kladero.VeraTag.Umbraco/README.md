@@ -1,6 +1,6 @@
 # vera[tag] for Umbraco
 
-![vera[tag] for Umbraco](https://raw.githubusercontent.com/kladero/veratag-umbraco-package/main/docs/images/veratag-umbraco-banner.png)
+![vera[tag] for Umbraco](https://raw.githubusercontent.com/kladero-official/veratag-umbraco-package/main/docs/images/veratag-umbraco-banner.png)
 
 The official **vera[tag] package for Umbraco** by **Kladero GmbH**. It synchronizes disclosure data from the [vera[tag] platform](https://vera-tag.com), adds a **vera[tag]** section to the Umbraco backoffice, and delivers language-aware AI content disclosures to your visitors.
 
@@ -41,9 +41,9 @@ Before you uninstall the package, use **Remove connection** under **Settings**: 
 
 ## Links
 
-- [Documentation and source](https://github.com/kladero/veratag-umbraco-package)
-- [Changelog](https://github.com/kladero/veratag-umbraco-package/blob/main/docs/CHANGELOG.md)
-- [Report an issue](https://github.com/kladero/veratag-umbraco-package/issues)
+- [Documentation and source](https://github.com/kladero-official/veratag-umbraco-package)
+- [Changelog](https://github.com/kladero-official/veratag-umbraco-package/blob/main/docs/CHANGELOG.md)
+- [Report an issue](https://github.com/kladero-official/veratag-umbraco-package/issues)
 
 Please report suspected security vulnerabilities privately through [kladero.com](https://kladero.com), and never include API keys or other credentials in public reports.
 

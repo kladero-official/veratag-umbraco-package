@@ -396,7 +396,7 @@ The admin UI checks compatibility with the vera[tag] backend. When the backend r
 
 ## Contributing and reporting issues
 
-Source transparency is an important part of vera[tag]. You can inspect the implementation, reproduce the release build, and use this repository to discuss code-level issues or potential improvements. Please [open an issue](https://github.com/kladero/veratag-umbraco-package/issues) for bug reports. See [`docs/CHANGELOG.md`](docs/CHANGELOG.md) for release notes.
+Source transparency is an important part of vera[tag]. You can inspect the implementation, reproduce the release build, and use this repository to discuss code-level issues or potential improvements. Please [open an issue](https://github.com/kladero-official/veratag-umbraco-package/issues) for bug reports. See [`docs/CHANGELOG.md`](docs/CHANGELOG.md) for release notes.
 
 For a useful report, include your Umbraco and .NET versions, the vera[tag] package version, the affected screen or feature, and steps to reproduce the problem. **Redact all credentials and personal data.**
 

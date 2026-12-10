@@ -14,10 +14,10 @@
     <Version>$(VeraTagReleaseVersion)</Version>
     <Authors>Kladero GmbH</Authors>
     <Company>Kladero GmbH</Company>
-    <Description>Deliver verifiable content disclosures and synchronize a vera[tag] channel in Umbraco.</Description>
+    <Description>Synchronizes AI content disclosures with the vera[tag] platform and serves language-aware disclosures on Umbraco sites.</Description>
     <PackageTags>umbraco;umbraco-marketplace;veratag;disclosure;transparency</PackageTags>
-    <PackageProjectUrl>https://github.com/kladero/veratag-umbraco-package</PackageProjectUrl>
-    <RepositoryUrl>https://github.com/kladero/veratag-umbraco-package</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/kladero-official/veratag-umbraco-package</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/kladero-official/veratag-umbraco-package</RepositoryUrl>
     <PackageLicenseExpression>GPL-2.0-or-later</PackageLicenseExpression>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageIcon>nuget-icon.png</PackageIcon>
